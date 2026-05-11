@@ -166,4 +166,4 @@ Do NOT use this tool on unauthorized networks.
 
 Developed by Yashraj
 
-Cybersecurity Enthusiast | SOC Aspirant | Python Developer
+Cybersecurity Enthusiast | SOC Aspirant | 
