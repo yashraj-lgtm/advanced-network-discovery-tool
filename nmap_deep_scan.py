@@ -23,9 +23,7 @@ def advanced_scan(ip):
         }
 
 
-        # -------------------------------
         # OS Detection
-        # -------------------------------
 
         if "osmatch" in scanner[ip]:
 
@@ -36,10 +34,9 @@ def advanced_scan(ip):
                 result["OS"] = os_matches[0]["name"]
 
 
-        # -------------------------------
+        
         # Service Detection
-        # -------------------------------
-
+        
         for protocol in scanner[ip].all_protocols():
 
             ports = scanner[ip][protocol].keys()
