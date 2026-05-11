@@ -12,9 +12,8 @@ scanned_devices = []
 import time
 scan_start_time = 0
 
-# -----------------------------------
+
 # Start Scan
-# -----------------------------------
 
 def start_scan():
 
@@ -65,10 +64,9 @@ def start_scan():
             )
 
 
-            # -----------------------------------
+            
             # Update Statistics
-            # -----------------------------------
-
+            
             total_devices = len(scanned_devices)
 
             total_ports = sum(
@@ -117,9 +115,8 @@ def start_scan():
     ).start()
 
 
-# -----------------------------------
+
 # Add Logs
-# -----------------------------------
 
 def add_log(message):
 
@@ -135,10 +132,7 @@ def add_log(message):
     window.update_idletasks()
 
 
-
-# -----------------------------------
 # Show Device Details
-# -----------------------------------
 
 def show_device_details(event):
 
@@ -161,9 +155,7 @@ def show_device_details(event):
     details_window.configure(bg="#0d1117")
 
 
-    # -----------------------------------
     # Title
-    # -----------------------------------
 
     title = tk.Label(
 
@@ -181,10 +173,8 @@ def show_device_details(event):
     title.pack(pady=15)
 
 
-    # -----------------------------------
     # Device Labels
-    # -----------------------------------
-
+    
     labels = [
 
         f"IP Address     : {values[0]}",
@@ -230,10 +220,9 @@ def show_device_details(event):
         )
 
 
-    # -----------------------------------
+  
     # Advanced Output Box
-    # -----------------------------------
-
+    
     advanced_output = tk.Text(
 
         details_window,
@@ -256,9 +245,8 @@ def show_device_details(event):
     advanced_output.pack(pady=15)
 
 
-    # -----------------------------------
+    
     # Advanced Nmap Scan
-    # -----------------------------------
 
     def run_advanced_scan():
 
@@ -321,10 +309,9 @@ def show_device_details(event):
             )
 
 
-    # -----------------------------------
+    
     # Advanced Scan Button
-    # -----------------------------------
-
+    
     advanced_button = tk.Button(
 
         details_window,
@@ -352,9 +339,8 @@ def show_device_details(event):
     advanced_output.pack(pady=15)
 
 
-# -----------------------------------
+
 # Add Device To GUI
-# -----------------------------------
 
 def add_device_to_gui(device):
 
@@ -409,9 +395,8 @@ def add_device_to_gui(device):
     window.after(0, insert_row)
 
 
-# -----------------------------------
+
 # Progress Update
-# -----------------------------------
 
 def update_progress(value):
 
@@ -420,9 +405,7 @@ def update_progress(value):
     window.update_idletasks()
 
 
-# -----------------------------------
 # GUI WINDOW
-# -----------------------------------
 
 window = tk.Tk()
 
@@ -435,9 +418,8 @@ window.geometry("1100x700")
 window.configure(bg="#0d1117")
 
 
-# -----------------------------------
+
 # Style
-# -----------------------------------
 
 style = ttk.Style()
 
@@ -479,9 +461,8 @@ style.configure(
 )
 
 
-# -----------------------------------
+
 # Title
-# -----------------------------------
 
 title = tk.Label(
 
@@ -499,9 +480,8 @@ title = tk.Label(
 title.pack(pady=20)
 
 
-# -----------------------------------
+
 # Statistics Frame
-# -----------------------------------
 
 stats_frame = tk.Frame(
     window,
@@ -574,9 +554,9 @@ time_label.grid(
 )
 
 
-# -----------------------------------
+
 # IP Entry
-# -----------------------------------
+
 
 ip_label = tk.Label(
 
@@ -643,9 +623,8 @@ ip_entry.bind("<FocusIn>", on_entry_click)
 ip_entry.bind("<FocusOut>", on_focusout)
 
 
-# -----------------------------------
+
 # Scan Button
-# -----------------------------------
 
 scan_button = tk.Button(
 
@@ -705,9 +684,8 @@ export_button = tk.Button(
 
 export_button.pack(pady=5)
 
-# -----------------------------------
+
 # Progress Bar
-# -----------------------------------
 
 progress_bar = ttk.Progressbar(
 
@@ -723,9 +701,7 @@ progress_bar = ttk.Progressbar(
 progress_bar.pack(pady=10)
 
 
-# -----------------------------------
 # Table Frame
-# -----------------------------------
 
 table_frame = tk.Frame(
     window,
@@ -735,9 +711,7 @@ table_frame = tk.Frame(
 table_frame.pack(pady=20)
 
 
-# -----------------------------------
 # Scrollbar
-# -----------------------------------
 
 table_scroll = tk.Scrollbar(
     table_frame
@@ -749,9 +723,8 @@ table_scroll.pack(
 )
 
 
-# -----------------------------------
+
 # Device Table
-# -----------------------------------
 
 device_table = ttk.Treeview(
 
@@ -779,9 +752,7 @@ table_scroll.config(
 )
 
 
-# -----------------------------------
 # Headings
-# -----------------------------------
 
 device_table.heading(
     "IP",
@@ -814,9 +785,7 @@ device_table.heading(
 )
 
 
-# -----------------------------------
 # Column Widths
-# -----------------------------------
 
 device_table.column(
     "IP",
@@ -859,13 +828,8 @@ device_table.bind(
 )
 
 
-# -----------------------------------
-# Run GUI
-# -----------------------------------
-
-# -----------------------------------
 # Live Scan Logs
-# -----------------------------------
+
 
 log_label = tk.Label(
 
