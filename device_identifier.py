@@ -12,10 +12,9 @@ def identify_device_type(hostname, vendor, ports):
     ]
 
 
-    # -----------------------------------
+    
     # Routers
-    # -----------------------------------
-
+    
     router_keywords = [
 
         "tp-link",
@@ -31,10 +30,9 @@ def identify_device_type(hostname, vendor, ports):
         return "Router"
 
 
-    # -----------------------------------
+    
     # Phones
-    # -----------------------------------
-
+    
     phone_keywords = [
 
         "samsung",
@@ -51,19 +49,15 @@ def identify_device_type(hostname, vendor, ports):
         return "Phone"
 
 
-    # -----------------------------------
     # Apple Devices
-    # -----------------------------------
-
+    
     if "apple" in vendor:
 
         return "Apple Device"
 
-
-    # -----------------------------------
+    
     # IoT Devices
-    # -----------------------------------
-
+    
     iot_keywords = [
 
         "raspberry",
@@ -76,26 +70,20 @@ def identify_device_type(hostname, vendor, ports):
         return "IoT Device"
 
 
-    # -----------------------------------
     # Windows PCs
-    # -----------------------------------
-
+    
     if 445 in port_numbers or 139 in port_numbers:
 
         return "Windows PC"
 
 
-    # -----------------------------------
     # Linux Devices
-    # -----------------------------------
-
+   
     if 22 in port_numbers:
 
         return "Linux/SSH Device"
 
 
-    # -----------------------------------
     # Default
-    # -----------------------------------
-
+   
     return "Unknown Device"
