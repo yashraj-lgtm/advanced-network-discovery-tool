@@ -1,0 +1,5 @@
+scapy
+python-nmap
+netaddr
+requests
+mac-vendor-lookup
