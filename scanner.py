@@ -11,18 +11,15 @@ from netaddr import IPNetwork # type: ignore
 import threading
 
 
-# -----------------------------------
 # Shared Results
-# -----------------------------------
 
 devices = []
 
 lock = threading.Lock()
 
 
-# -----------------------------------
+
 # Scan Single Host
-# -----------------------------------
 
 def scan_host(
 
@@ -89,10 +86,8 @@ def scan_host(
     )
 
 
-    # -----------------------------------
     # STRICT FILTERING
-    # -----------------------------------
-
+    
     valid_host = False
 
 
@@ -136,9 +131,8 @@ def scan_host(
             device_callback(device_info)
 
 
-# -----------------------------------
+
 # Main Network Scan
-# -----------------------------------
 
 def scan_network(
 
